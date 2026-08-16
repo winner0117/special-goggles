@@ -1,0 +1,12 @@
+.life-motto{z-index:6}
+.life-photos{z-index:2}
+.life-photos img.visible{opacity:.88}
+
+@media(max-width:720px){
+  .life-motto{font-size:clamp(31px,10.5vw,54px);line-height:1.18;width:94vw}
+  .life-motto span{margin:12px auto}
+  .life-motto span:nth-child(1){transform:rotate(-6deg) translateX(-8%)}
+  .life-motto span:nth-child(2){transform:rotate(3deg) translateX(8%)}
+  .life-motto span:nth-child(3){transform:rotate(-4deg) translateX(-6%)}
+  .life-motto span:nth-child(4){transform:rotate(5deg) translateX(10%)}
+}
